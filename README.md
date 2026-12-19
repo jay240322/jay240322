@@ -15,44 +15,57 @@
 ## Works
 
 ###  [Secura](https://github.com/jay240322/Secura-security-scanning.git) :
-*  An autonomous pre-merge security gate and GitHub App [secura-security-scanner](https://github.com/apps/secura-security-scanner) that inspects pull request diffs in-memory to block exposed API keys, cloud credentials, and private certificates before merge. Powered by Tree-Sitter AST parsing and Shannon entropy filtering across 100+ secret signatures, it delivers sub-50ms scans with zero source code retention and 99.4% fewer false positives.
+* Automated DevSecOps gate for GitHub PRs—blocks exposed secrets, AST-verified vulnerabilities, duplicate code, and CVE risks before merge.
+* Delivers inline review comments and real-time finding remediation with zero-noise gating to protect production branches.
 
 ###
 
 ### [KubeSense](https://github.com/jay240322/KubeSense.git) :
-*   Developed an AI-powered Kubernetes diagnostic tool using Google Gemini LLM to analyze cluster errors and deliver automated root-cause analysis with actionable remediation steps. Built an interactive web dashboard for real-time diagnostic visualization, accelerating cluster issue identification and reducing troubleshooting overhead for DevOps workflows.
+* AI-powered Kubernetes diagnostic tool using Google Gemini LLM to analyze cluster errors and deliver automated root-cause analysis.
+* Features an interactive web dashboard for real-time visualization and actionable remediation steps that speed up DevOps troubleshooting.
 
 ###
 
 ### [Devspace](https://github.com/jay240322/Devspace.git) :
-* Devspace is an interactive, Go-based CLI tool that automates production-grade application scaffolding. Through type-safe terminal prompts, it instantly generates optimized frontend or backend folder structures, multi-stage Dockerfiles, and Kubernetes deployment manifests—unifying framework setup, containerization, and cluster deployment into a single, error-free workflow.
+* Interactive Go-based CLI that automates production-grade frontend and backend application scaffolding via type-safe terminal prompts.
+* Generates optimized folder structures, multi-stage Dockerfiles, and Kubernetes manifests in a single error-free workflow.
+
+####
+
+### [zero-ddl](https://github.com/jay240322/zero-ddl) :
+* Zero-dependency SQL DDL static analyzer in Node.js that catches blocking PostgreSQL and MySQL migration locks before production.
+* Runs as a CLI, CI gate, Agent Skill (`SKILL.md`), and stdio MCP server for AI coding agents like Cursor and Claude Desktop.
 
 ####
 
 ### [ci-cd-sandbox](https://github.com/jay240322/cicd-sandbox.git) :
-*  CI/CD Sandbox is a hands-on DevOps project created to demonstrate and experiment with modern Continuous Integration and Continuous Deployment (CI/CD) practices. The repository serves as a testing environment for building automated pipelines that streamline the software delivery lifecycle—from code commits to deployment.
+* Hands-on DevOps playground demonstrating automated CI/CD pipelines from code commit to production deployment.
+* Uses GitHub Actions, Jenkins, Docker, Kubernetes, and Nginx to test modern delivery and GitOps workflows.
 
 ####
 
 ### [ Deploy-Guard ](https://github.com/jay240322/Deploy-Guard.git) :
-* Deploy-Guard is a pre-deployment defense system designed to inspect source repositories for sensitive credentials and visualize complex CI/CD workflows, Integrated automated security policy gates and alerting to catch pipeline misconfigurations early, reducing release vulnerabilities and deployment risks.
+* Pre-deployment security scanner that inspects source repositories for sensitive credentials and visualizes complex CI/CD workflows.
+* Integrates automated policy gates and alerting to catch pipeline misconfigurations early and reduce release risks.
 
 ####
   
 ### [CRICZONE](https://github.com/jay240322/Criczone.git)  :
-*  CricZone is a modern, full-stack cricket platform built with the MERN stack that delivers live cricket scores, match schedules, player statistics, team information, and the latest cricket news through a clean and responsive interface. It provides cricket enthusiasts with a seamless experience to follow ongoing matches, explore upcoming fixtures, analyze past results, and stay updated with real-time cricket events.
+* Full-stack MERN cricket platform delivering live scores, match schedules, player statistics, and team news in a responsive UI.
+* Lets fans follow ongoing matches, browse upcoming fixtures, and analyze past results in real time.
 
 ####
 
 ### [Notebook](https://github.com/jay240322/Notebook.git) :
-*  It is a modern, responsive note-taking web application designed to help users capture, organize, and manage their notes efficiently. It provides an intuitive interface for creating, editing, deleting, and searching notes, making it easy to keep personal ideas, tasks, and important information organized in one place.
+* Modern, responsive full-stack note-taking web app built to capture, organize, and manage notes efficiently.
+* Provides a clean interface for creating, editing, deleting, and searching ideas and tasks in one place.
 
 ---
 
 ## Stack
 | Category | Technologies |
 |-----------|--------------|
-| **Languages** | JavaScript, TypeScript, Python, Go, Bash |
+| **Languages** | JavaScript, TypeScript, Python, Go ,Rust ,Bash |
 | **Frameworks** | React.js, Next.js, Node.js, Express.js, Django, Flask |
 | **DevOps & Security** | AWS, Docker, Kubernetes, Jenkins, GitHub Actions, Argo CD, Ansible, Nginx |
 | **Databases** | MongoDB, PostgreSQL, SQLite |
